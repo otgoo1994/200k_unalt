@@ -13,7 +13,7 @@ export const questions = [
   {
     id: 1,
     category: 0,
-    level: 4,
+    level: 1,
     label: '=COUNTIF(A1:A10, "Apple") функц юу хийх вэ?',
     answers: [
       { label: '"Apple" гэсэн үгтэй нүднүүдийг нэмнэ', answerYn: false },
@@ -25,7 +25,7 @@ export const questions = [
   {
     id: 2,
     category: 1,
-    level: 4,
+    level: 1,
     label:
       "Нэг хуудсан дээр нэг баганатай болон хоёр баганатай текстийг зэрэг байрлуулахын тулд юу ашиглах вэ?",
     answers: [
@@ -38,7 +38,7 @@ export const questions = [
   {
     id: 3,
     category: 2,
-    level: 4,
+    level: 2,
     label: "Ctrl + Y товчлол юу хийдэг вэ?",
     answers: [
       { label: "Undo (Буцаах)", answerYn: false },
@@ -50,7 +50,7 @@ export const questions = [
   {
     id: 4,
     category: 5,
-    level: 4,
+    level: 2,
     label: 'Дэлгэцийн "Refresh Rate" (Hz) өндөр байх нь юунд сайн бэ?',
     answers: [
       { label: "Өнгөний ялгарал сайжирна", answerYn: false },
@@ -65,7 +65,7 @@ export const questions = [
   {
     id: 5,
     category: 4,
-    level: 4,
+    level: 3,
     label: '"End-to-End Encryption" (E2EE) гэж юу вэ?',
     answers: [
       { label: "Сервер дээр мессеж уншигдана", answerYn: false },
@@ -80,7 +80,7 @@ export const questions = [
   {
     id: 6,
     category: 7,
-    level: 4,
+    level: 3,
     label: "Вэб сайтын хаягт http:// болон https:// хоёрын ялгаа?",
     answers: [
       { label: "Ялгаагүй", answerYn: false },
@@ -124,7 +124,7 @@ export const questions = [
   {
     id: 9,
     category: 2,
-    level: 7,
+    level: 5,
     label: "Ctrl + W товчлол хөтөч дээр ямар үйлдэл хийдэг вэ?",
     answers: [
       { label: "Бүх цонхыг хаана", answerYn: false },
@@ -135,7 +135,7 @@ export const questions = [
   {
     id: 10,
     category: 6,
-    level: 7,
+    level: 5,
     label:
       "Цахим орчинд бусдыг санаатайгаар доромжлох, заналхийлэх үйлдлийг юу гэдэг вэ?",
     answers: [
@@ -147,7 +147,7 @@ export const questions = [
   {
     id: 11,
     category: 5,
-    level: 7,
+    level: 6,
     label:
       'Компьютерийн "Virtual Memory" (Виртуал санах ой) хаана байрладаг вэ?',
     answers: [
@@ -159,7 +159,7 @@ export const questions = [
   {
     id: 12,
     category: 1,
-    level: 7,
+    level: 6,
     label:
       'Word-д зургийг текстийн ард (Background) оруулахын тулд "Wrap Text" цэснээс юуг сонгох вэ?',
     answers: [

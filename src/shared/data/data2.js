@@ -13,7 +13,7 @@ export const questions = [
   {
     id: 1,
     category: 0,
-    level: 4,
+    level: 1,
     label:
       "$A1 гэсэн хаяглал хуулахад хэрхэн өөрчлөгдөх вэ? A) Багана, мөр хоёулаа өөрчлөгдөнө",
     answers: [
@@ -38,7 +38,7 @@ export const questions = [
   {
     id: 2,
     category: 1,
-    level: 4,
+    level: 1,
     label: "Word хүснэгтийн нүднүүдийг нэгтгэх команд?",
     answers: [
       {
@@ -62,7 +62,7 @@ export const questions = [
   {
     id: 3,
     category: 2,
-    level: 4,
+    level: 2,
     label: "Windows + D товчлуурын үүрэг?",
     answers: [
       {
@@ -86,7 +86,7 @@ export const questions = [
   {
     id: 4,
     category: 5,
-    level: 4,
+    level: 2,
     label: "RAM болон ROM-ийн үндсэн ялгаа?",
     answers: [
       {
@@ -110,7 +110,7 @@ export const questions = [
   {
     id: 5,
     category: 4,
-    level: 4,
+    level: 3,
     label:
       "Хүний сэтгэл зүйд нөлөөлж, итгэл үнэмшил төрүүлэх замаар нууц мэдээлэл авах аргыг юу гэдэг вэ?",
     answers: [
@@ -135,7 +135,7 @@ export const questions = [
   {
     id: 6,
     category: 7,
-    level: 4,
+    level: 3,
     label: 'Хөтөч дээр "Cookie" гэж юу вэ? ',
     answers: [
       {
@@ -208,7 +208,7 @@ export const questions = [
   {
     id: 9,
     category: 0,
-    level: 7,
+    level: 5,
     label: "=COUNTA(A1:A5) функц юуг тоолох вэ? ",
     answers: [
       {
@@ -228,7 +228,7 @@ export const questions = [
   {
     id: 10,
     category: 1,
-    level: 7,
+    level: 5,
     label: "Word-д ^p тэмдэгт юуг илэрхийлдэг вэ (Find & Replace цонхонд)?",
     answers: [
       {
@@ -248,7 +248,7 @@ export const questions = [
   {
     id: 11,
     category: 5,
-    level: 7,
+    level: 6,
     label:
       "Компьютер асахад үйлдлийн систем ачааллахаас өмнө ажилладаг програм?",
     answers: [
@@ -269,7 +269,7 @@ export const questions = [
   {
     id: 12,
     category: 6,
-    level: 7,
+    level: 6,
     label: '"Creative Commons Zero (CC0)" лиценз ямар утгатай вэ?',
     answers: [
       {

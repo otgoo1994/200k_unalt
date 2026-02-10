@@ -13,7 +13,7 @@ export const questions = [
   {
     id: 1,
     category: 0,
-    level: 4,
+    level: 1,
     label: "=POWER(2, 3) функцийн үр дүн?",
     answers: [
       { label: "9", answerYn: false },
@@ -25,7 +25,7 @@ export const questions = [
   {
     id: 2,
     category: 1,
-    level: 4,
+    level: 1,
     label: "Текстийг баруун тийш зэрэгцүүлэх (Align Right) товчлол?",
     answers: [
       { label: "Ctrl + E", answerYn: false },
@@ -37,7 +37,7 @@ export const questions = [
   {
     id: 3,
     category: 2,
-    level: 4,
+    level: 2,
     label: "Ctrl + V товчлуур юу хийдэг вэ?",
     answers: [
       { label: "Paste (Буулгах)", answerYn: true },
@@ -49,7 +49,7 @@ export const questions = [
   {
     id: 4,
     category: 5,
-    level: 4,
+    level: 2,
     label: '"Input Device" (Оролтын төхөөрөмж)-д аль нь орох вэ?',
     answers: [
       { label: "Keyboard, Mouse", answerYn: true },
@@ -61,7 +61,7 @@ export const questions = [
   {
     id: 5,
     category: 4,
-    level: 4,
+    level: 3,
     label: '"Hacker" гэж хэн бэ?',
     answers: [
       { label: "Компьютер засдаг хүн", answerYn: false },
@@ -77,7 +77,7 @@ export const questions = [
   {
     id: 6,
     category: 7,
-    level: 4,
+    level: 3,
     label: '"E-mail" гэж юу вэ?',
     answers: [
       { label: "Цахим гарын үсэг", answerYn: false },
@@ -113,7 +113,7 @@ export const questions = [
   {
     id: 9,
     category: 2,
-    level: 7,
+    level: 5,
     label: "Ctrl + S товчлуур юу хийдэг вэ?",
     answers: [
       { label: "Save (Хадгалах)", answerYn: true },
@@ -124,7 +124,7 @@ export const questions = [
   {
     id: 10,
     category: 6,
-    level: 7,
+    level: 5,
     label: '"Digital Citizenship" (Дижитал иргэншил) гэж юу вэ?',
     answers: [
       {
@@ -138,7 +138,7 @@ export const questions = [
   {
     id: 11,
     category: 5,
-    level: 7,
+    level: 6,
     label: '"Output Device" (Гаралтын төхөөрөмж)-д аль нь орох вэ?',
     answers: [
       { label: "Monitor, Printer", answerYn: true },
@@ -149,7 +149,7 @@ export const questions = [
   {
     id: 12,
     category: 1,
-    level: 7,
+    level: 6,
     label: "Текстийг голлуулах (Center) товчлол?",
     answers: [
       { label: "Ctrl + E", answerYn: true },

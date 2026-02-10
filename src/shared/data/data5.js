@@ -13,7 +13,7 @@ export const questions = [
   {
     id: 1,
     category: 0,
-    level: 4,
+    level: 1,
     label: '=TRIM(" Hello World ") функцийн үр дүн?',
     answers: [
       { label: '"HelloWorld"', answerYn: false },
@@ -28,7 +28,7 @@ export const questions = [
   {
     id: 2,
     category: 1,
-    level: 4,
+    level: 1,
     label: 'Текстийг "Justify" буюу хоёр талд тэгшлэх товчлол?',
     answers: [
       { label: "Ctrl + L", answerYn: false },
@@ -40,7 +40,7 @@ export const questions = [
   {
     id: 3,
     category: 2,
-    level: 4,
+    level: 2,
     label: "Excel-д одоогийн цагийг (Time) оруулах товчлол?",
     answers: [
       { label: "Ctrl + ;", answerYn: false },
@@ -52,7 +52,7 @@ export const questions = [
   {
     id: 4,
     category: 5,
-    level: 4,
+    level: 2,
     label:
       "Компьютерийн эд ангиудыг хооронд нь холбодог үндсэн хавтанг юу гэдэг вэ?",
     answers: [
@@ -65,7 +65,7 @@ export const questions = [
   {
     id: 5,
     category: 4,
-    level: 4,
+    level: 3,
     label: '"Firewall" (Галт хана) ямар үүрэгтэй вэ?',
     answers: [
       { label: "Компьютерийг хөргөх", answerYn: false },
@@ -80,7 +80,7 @@ export const questions = [
   {
     id: 6,
     category: 7,
-    level: 4,
+    level: 3,
     label: '"Cloud Computing" (Үүлэн тооцоолол) гэж юу вэ?',
     answers: [
       { label: "Цаг агаарын мэдээ", answerYn: false },
@@ -126,7 +126,7 @@ export const questions = [
   {
     id: 9,
     category: 2,
-    level: 7,
+    level: 5,
     label: "Вэб хөтөч дээр хуудасны текстийг томруулах (Zoom In) товчлол?",
     answers: [
       { label: "Ctrl + (+)", answerYn: true },
@@ -137,7 +137,7 @@ export const questions = [
   {
     id: 10,
     category: 6,
-    level: 7,
+    level: 5,
     label: '"Plagiarism" буюу оюуны хулгай гэж юу вэ?',
     answers: [
       { label: "Бусдын компьютерийг эвдэх", answerYn: false },
@@ -152,7 +152,7 @@ export const questions = [
   {
     id: 11,
     category: 5,
-    level: 7,
+    level: 6,
     label: "USB 3.0 болон USB 2.0-ийг хараад хэрхэн ялгах вэ?",
     answers: [
       {
@@ -166,7 +166,7 @@ export const questions = [
   {
     id: 12,
     category: 1,
-    level: 7,
+    level: 6,
     label:
       '"Table of Contents" (Гарчиг) үүсгэхийн тулд текстүүдийг юутай холбох шаардлагатай вэ?',
     answers: [

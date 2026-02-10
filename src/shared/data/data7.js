@@ -13,7 +13,7 @@ export const questions = [
   {
     id: 1,
     category: 0, // Excel
-    level: 4,
+    level: 1,
     label: "=NOW() функц ямар үр дүн үзүүлдэг вэ?",
     answers: [
       { label: "Зөвхөн огноо", answerYn: false },
@@ -25,7 +25,7 @@ export const questions = [
   {
     id: 2,
     category: 1, // Word
-    level: 4,
+    level: 1,
     label: '"Watermark"-ийг ихэвчлэн ямар зорилгоор ашигладаг вэ?',
     answers: [
       { label: "Хуудсыг дугаарлах", answerYn: false },
@@ -41,7 +41,7 @@ export const questions = [
   {
     id: 3,
     category: 2, // Гарны хослол
-    level: 4,
+    level: 2,
     label: "Windows дээр Windows + L товчлуур юу хийдэг вэ?",
     answers: [
       { label: "Log out хийнэ", answerYn: false },
@@ -53,7 +53,7 @@ export const questions = [
   {
     id: 4,
     category: 5, // Компьютер
-    level: 4,
+    level: 2,
     label: "Компьютерийн хурдад хамгийн их нөлөөлдөг 3 үндсэн үзүүлэлт?",
     answers: [
       { label: "Monitor, Keyboard, Mouse", answerYn: false },
@@ -65,7 +65,7 @@ export const questions = [
   {
     id: 5,
     category: 4, // Аюулгүй байдал
-    level: 4,
+    level: 3,
     label: "Нууц үгээ мартсан тохиолдолд сэргээх хамгийн найдвартай арга?",
     answers: [
       { label: "Шинэ хаяг нээх", answerYn: false },
@@ -77,7 +77,7 @@ export const questions = [
   {
     id: 6,
     category: 7, // Интернэт
-    level: 4,
+    level: 3,
     label: "HTML хэлний үндсэн үүрэг?",
     answers: [
       { label: "Програм зохиох", answerYn: false },
@@ -113,7 +113,7 @@ export const questions = [
   {
     id: 9,
     category: 2, // Гарны хослол
-    level: 7,
+    level: 5,
     label: "Word дээр бүх текстийг сонгох (Select All) товчлол?",
     answers: [
       { label: "Ctrl + A", answerYn: true },
@@ -124,7 +124,7 @@ export const questions = [
   {
     id: 10,
     category: 6, // Ёс зүй
-    level: 7,
+    level: 5,
     label: '"Copyright Infringement" гэж юу вэ?',
     answers: [
       { label: "Зохиогчийн эрх авах", answerYn: false },
@@ -135,7 +135,7 @@ export const questions = [
   {
     id: 11,
     category: 5, // Компьютер
-    level: 7,
+    level: 6,
     label: "Driver (Драйвер) гэж юу вэ?",
     answers: [
       {
@@ -150,7 +150,7 @@ export const questions = [
   {
     id: 12,
     category: 1, // Word
-    level: 7,
+    level: 6,
     label: '"Drop Cap" гэж юу вэ?',
     answers: [
       { label: "Текстийг жижигрүүлэх", answerYn: false },

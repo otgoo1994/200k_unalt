@@ -13,7 +13,7 @@ export const questions = [
   {
     id: 1,
     category: 0,
-    level: 4,
+    level: 1,
     label:
       "VLOOKUP функцийн хайж буй утга (lookup_value) хүснэгтийн аль баганад байх ёстой вэ?",
     answers: [
@@ -26,7 +26,7 @@ export const questions = [
   {
     id: 2,
     category: 1,
-    level: 4,
+    level: 1,
     label:
       "Текстийг багана (Column) болгон хуваасан үед, текстийг дараагийн баганын эхлэл рүү шилжүүлэх команд?",
     answers: [
@@ -39,7 +39,7 @@ export const questions = [
   {
     id: 3,
     category: 2,
-    level: 4,
+    level: 2,
     label: "Desktop дээр дарж байгаад Alt + F4 дарвал яах вэ?",
     answers: [
       { label: "Юу ч болохгүй", answerYn: false },
@@ -51,7 +51,7 @@ export const questions = [
   {
     id: 4,
     category: 5,
-    level: 4,
+    level: 2,
     label: "FAT32 файлын системийн гол дутагдал юу вэ?",
     answers: [
       { label: "Mac дээр уншдаггүй", answerYn: false },
@@ -66,7 +66,7 @@ export const questions = [
   {
     id: 5,
     category: 4,
-    level: 4,
+    level: 3,
     label:
       "2FA буюу Хоёр шатлалт баталгаажуулалтын хоёр дахь хүчин зүйл нь ихэвчлэн юу байдаг вэ?",
     answers: [
@@ -82,7 +82,7 @@ export const questions = [
   {
     id: 6,
     category: 7,
-    level: 4,
+    level: 3,
     label: ".gov.mn өргөтгөл ямар байгууллагыг илэрхийлэх вэ?",
     answers: [
       { label: "Боловсролын байгууллага", answerYn: false },
@@ -119,7 +119,7 @@ export const questions = [
   {
     id: 9,
     category: 2,
-    level: 7,
+    level: 5,
     label: "Текстийг үг, үгээр нь (үсгээр биш) идэвхжүүлж сонгох товчлол?",
     answers: [
       { label: "Shift + Arrow", answerYn: false },
@@ -130,7 +130,7 @@ export const questions = [
   {
     id: 10,
     category: 6,
-    level: 7,
+    level: 5,
     label: "Passive Digital Footprint гэж юу вэ?",
     answers: [
       { label: "Таны өөрөө бичсэн пост", answerYn: false },
@@ -144,7 +144,7 @@ export const questions = [
   {
     id: 11,
     category: 1,
-    level: 7,
+    level: 6,
     label:
       "Баримтын зөвхөн эхний хуудсыг өөр толгой (Header)-той болгох тохиргоо?",
     answers: [
@@ -156,7 +156,7 @@ export const questions = [
   {
     id: 12,
     category: 5,
-    level: 7,
+    level: 6,
     label: "1 Gigahertz (GHz) нь секундэд хэдэн cycle вэ?",
     answers: [
       { label: "1 сая", answerYn: false },

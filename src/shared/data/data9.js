@@ -13,7 +13,7 @@ export const questions = [
   {
     id: 1,
     category: 0,
-    level: 4,
+    level: 1,
     label: "=SQRT(64) функцийн үр дүн?",
     answers: [
       { label: "6", answerYn: false },
@@ -25,7 +25,7 @@ export const questions = [
   {
     id: 2,
     category: 1,
-    level: 4,
+    level: 1,
     label: "Текстийг тодруулах (Bold) товчлол?",
     answers: [
       { label: "Ctrl + B", answerYn: true },
@@ -37,7 +37,7 @@ export const questions = [
   {
     id: 3,
     category: 2,
-    level: 4,
+    level: 2,
     label: "Ctrl + Z товчлуур юу хийдэг вэ?",
     answers: [
       { label: "Redo", answerYn: false },
@@ -49,7 +49,7 @@ export const questions = [
   {
     id: 4,
     category: 5,
-    level: 4,
+    level: 2,
     label: '"Extension" (Өргөтгөл) гэж юу вэ?',
     answers: [
       {
@@ -65,7 +65,7 @@ export const questions = [
   {
     id: 5,
     category: 4,
-    level: 4,
+    level: 3,
     label: '"Spam" гэж юу вэ?',
     answers: [
       {
@@ -80,7 +80,7 @@ export const questions = [
   {
     id: 6,
     category: 7,
-    level: 4,
+    level: 3,
     label: '"Browser History" гэж юу вэ?',
     answers: [
       { label: "Таны зочилсон вэб сайтуудын жагсаалт", answerYn: true },
@@ -117,7 +117,7 @@ export const questions = [
   {
     id: 9,
     category: 2,
-    level: 7,
+    level: 5,
     label: "Ctrl + C товчлуур юу хийдэг вэ?",
     answers: [
       { label: "Copy", answerYn: true },
@@ -128,7 +128,7 @@ export const questions = [
   {
     id: 10,
     category: 6,
-    level: 7,
+    level: 5,
     label: "Хуурамч мэдээ (Fake News) тараах нь дижитал ёс зүйд нийцэх үү?",
     answers: [
       { label: "Үгүй", answerYn: true },
@@ -139,7 +139,7 @@ export const questions = [
   {
     id: 11,
     category: 5,
-    level: 7,
+    level: 6,
     label: "Компьютерийн дэлгэцийн нягтралыг (Resolution) юугаар хэмждэг вэ?",
     answers: [
       { label: "Pixel", answerYn: true },
@@ -150,7 +150,7 @@ export const questions = [
   {
     id: 12,
     category: 1,
-    level: 7,
+    level: 6,
     label: "Текстийг налуу (Italic) болгох товчлол?",
     answers: [
       { label: "Ctrl + I", answerYn: true },

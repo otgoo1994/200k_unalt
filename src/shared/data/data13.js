@@ -13,7 +13,7 @@ export const questions = [
   {
     id: 1,
     category: 0,
-    level: 4,
+    level: 1,
     label: "=ABS(-10) функцийн үр дүн?",
     answers: [
       { label: "Error", answerYn: false },
@@ -25,7 +25,7 @@ export const questions = [
   {
     id: 2,
     category: 1,
-    level: 4,
+    level: 1,
     label: "Текстийг хуулах (Copy) товчлол?",
     answers: [
       { label: "Ctrl + Z", answerYn: false },
@@ -37,7 +37,7 @@ export const questions = [
   {
     id: 3,
     category: 2,
-    level: 4,
+    level: 2,
     label: "Shift + Delete товчлуур юу хийдэг вэ?",
     answers: [
       { label: "Restore", answerYn: false },
@@ -49,7 +49,7 @@ export const questions = [
   {
     id: 4,
     category: 3,
-    level: 4,
+    level: 2,
     label: "Recycle Bin гэж юу вэ?",
     answers: [
       { label: "Програм", answerYn: false },
@@ -61,7 +61,7 @@ export const questions = [
   {
     id: 5,
     category: 0,
-    level: 4,
+    level: 3,
     label: "Virus гэж юу вэ?",
     answers: [
       { label: "Компьютерт хор хөнөөл учруулдаг програм", answerYn: true },
@@ -73,7 +73,7 @@ export const questions = [
   {
     id: 6,
     category: 1,
-    level: 4,
+    level: 3,
     label: "Offline гэж юу вэ?",
     answers: [
       { label: "Тоглоом", answerYn: false },
@@ -109,7 +109,7 @@ export const questions = [
   {
     id: 9,
     category: 0,
-    level: 7,
+    level: 5,
     label: "Esc товчлуур юу хийдэг вэ?",
     answers: [
       { label: "Enter", answerYn: false },
@@ -120,7 +120,7 @@ export const questions = [
   {
     id: 10,
     category: 1,
-    level: 7,
+    level: 5,
     label: "Интернэтэд танихгүй хүнд хувийн мэдээллээ өгөх нь?",
     answers: [
       { label: "Хамаагүй", answerYn: false },
@@ -131,7 +131,7 @@ export const questions = [
   {
     id: 11,
     category: 2,
-    level: 7,
+    level: 6,
     label: "Desktop гэж юу вэ?",
     answers: [
       { label: "Зөөврийн компьютер", answerYn: false },
@@ -145,7 +145,7 @@ export const questions = [
   {
     id: 12,
     category: 3,
-    level: 7,
+    level: 6,
     label: "Текстийн өнгийг өөрчлөх хэсэг?",
     answers: [
       { label: "Background Color", answerYn: false },

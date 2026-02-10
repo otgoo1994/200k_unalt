@@ -13,7 +13,7 @@ export const questions = [
   {
     id: 1,
     category: 0,
-    level: 4,
+    level: 1,
     label: "A$1 гэсэн хаяглал хуулахад хэрхэн өөрчлөгдөх вэ?",
     answers: [
       { label: "Мөр өөрчлөгдөнө, багана өөрчлөгдөхгүй", answerYn: true },
@@ -28,7 +28,7 @@ export const questions = [
   {
     id: 2,
     category: 1,
-    level: 4,
+    level: 1,
     label: 'Word-д "Superscript" ($X^2$) бичих товчлол?',
     answers: [
       { label: "Ctrl + Shift + (+)", answerYn: true },
@@ -40,7 +40,7 @@ export const questions = [
   {
     id: 3,
     category: 2,
-    level: 4,
+    level: 2,
     label: "Файлын нэрийг өөрчлөх (Rename) товчлуур?",
     answers: [
       { label: "F1", answerYn: false },
@@ -52,7 +52,7 @@ export const questions = [
   {
     id: 4,
     category: 5,
-    level: 4,
+    level: 2,
     label: "1 Byte нь хэдэн Bit-тэй тэнцүү вэ?",
     answers: [
       { label: "4", answerYn: false },
@@ -64,7 +64,7 @@ export const questions = [
   {
     id: 5,
     category: 4,
-    level: 4,
+    level: 3,
     label: '"Keylogger" гэж ямар төрлийн програм бэ?',
     answers: [
       { label: "Вирус устгадаг", answerYn: false },
@@ -80,7 +80,7 @@ export const questions = [
   {
     id: 6,
     category: 7,
-    level: 4,
+    level: 3,
     label: "URL гэдэг үгний товчлол?",
     answers: [
       { label: "Universal Resource Line", answerYn: false },
@@ -120,7 +120,7 @@ export const questions = [
   {
     id: 9,
     category: 2,
-    level: 7,
+    level: 5,
     label: "Chrome дээр татсан файлуудын (Downloads) цонхыг нээх товчлол?",
     answers: [
       { label: "Ctrl + J", answerYn: true },
@@ -131,7 +131,7 @@ export const questions = [
   {
     id: 10,
     category: 6,
-    level: 7,
+    level: 5,
     label: '"Netiquette" гэж юу вэ?',
     answers: [
       { label: "Сүлжээний хурд", answerYn: false },
@@ -145,7 +145,7 @@ export const questions = [
   {
     id: 11,
     category: 5,
-    level: 7,
+    level: 6,
     label: "GPU гэж юу вэ?",
     answers: [
       { label: "Төв процессор", answerYn: false },
@@ -156,7 +156,7 @@ export const questions = [
   {
     id: 12,
     category: 1,
-    level: 7,
+    level: 6,
     label: '"Landscape" болон "Portrait" нь хуудасны юуг заадаг вэ?',
     answers: [
       { label: "Хэмжээ", answerYn: false },

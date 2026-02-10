@@ -12,7 +12,7 @@ export const questions = [
   {
     id: 1,
     category: 0,
-    level: 4,
+    level: 1,
     label:
       '=IF(AND(A1>10, B1<5), "Yes", "No") томьёо бичигдсэн ба A1=12, B1=5 байхад үр дүн юу гарах вэ? ',
     answers: [
@@ -37,7 +37,7 @@ export const questions = [
   {
     id: 2,
     category: 1,
-    level: 4,
+    level: 1,
     label:
       '"Section Break (Next Page)" болон "Page Break" хоёрын гол ялгаа юу вэ?',
     answers: [
@@ -63,7 +63,7 @@ export const questions = [
   {
     id: 3,
     category: 2,
-    level: 4,
+    level: 2,
     label:
       "Windows дээр Windows + Shift + S товчлуурын хослол ямар үйлдэл хийдэг вэ?",
     answers: [
@@ -88,7 +88,7 @@ export const questions = [
   {
     id: 4,
     category: 3,
-    level: 4,
+    level: 2,
     label:
       "Бүх слайдын гарчгийн фонтыг нэгэн зэрэг ижил болгох хамгийн зөв арга? ",
     answers: [
@@ -113,7 +113,7 @@ export const questions = [
   {
     id: 5,
     category: 4,
-    level: 4,
+    level: 3,
     label:
       "Банкны хуурамч сайт руу хэрэглэгчийг үсэргэж мэдээлэл алдахыг юу гэдэг вэ?",
     answers: [
@@ -138,7 +138,7 @@ export const questions = [
   {
     id: 6,
     category: 5,
-    level: 4,
+    level: 3,
     label:
       "IPv4 хаяг онолын хувьд хамгийн ихдээ хэдэн тэрбум төхөөрөмжийг хаяглах боломжтой вэ?",
     answers: [
@@ -212,7 +212,7 @@ export const questions = [
   {
     id: 9,
     category: 2,
-    level: 7,
+    level: 5,
     label: "Ctrl + Shift + Esc дарахад юу нээгдэх вэ?",
     answers: [
       {
@@ -232,7 +232,7 @@ export const questions = [
   {
     id: 10,
     category: 6,
-    level: 7,
+    level: 5,
     label: '"Open Source" програм хангамжийн үндсэн шинж чанар?',
     answers: [
       {
@@ -252,7 +252,7 @@ export const questions = [
   {
     id: 11,
     category: 1,
-    level: 7,
+    level: 6,
     label:
       '"Mail Merge" ашиглахад Excel файлаас мэдээлэл татахыг юу гэж нэрлэдэг вэ?',
     answers: [
@@ -273,7 +273,7 @@ export const questions = [
   {
     id: 12,
     category: 3,
-    level: 7,
+    level: 6,
     label: '"Animation Pane"-ийн гол үүрэг юу вэ?',
     answers: [
       {

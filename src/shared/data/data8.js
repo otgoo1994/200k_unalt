@@ -13,7 +13,7 @@ export const questions = [
   {
     id: 1,
     category: 0, // Excel
-    level: 4,
+    level: 1,
     label: '=CONCATENATE("M", "S", " Office") функцийн үр дүн?',
     answers: [
       { label: "M S Office", answerYn: false },
@@ -25,7 +25,7 @@ export const questions = [
   {
     id: 2,
     category: 1, // Word
-    level: 4,
+    level: 1,
     label:
       'Word баримтыг PDF болгон хадгалахын тулд "Save As" цэснээс гадна аль цэсийг ашиглаж болох вэ?',
     answers: [
@@ -38,7 +38,7 @@ export const questions = [
   {
     id: 3,
     category: 2, // Гарны хослол
-    level: 4,
+    level: 2,
     label: "Alt + Tab товчлуур юу хийдэг вэ?",
     answers: [
       { label: "Шинэ цонх нээнэ", answerYn: false },
@@ -50,7 +50,7 @@ export const questions = [
   {
     id: 4,
     category: 5, // Компьютер
-    level: 4,
+    level: 2,
     label: "Процессорын хурдыг (Clock Speed) ямар нэгжээр хэмждэг вэ?",
     answers: [
       { label: "GB", answerYn: false },
@@ -62,7 +62,7 @@ export const questions = [
   {
     id: 5,
     category: 4, // Аюулгүй байдал
-    level: 4,
+    level: 3,
     label: '"Adware" гэж юу вэ?',
     answers: [
       { label: "Вирусны эсрэг програм", answerYn: false },
@@ -77,7 +77,7 @@ export const questions = [
   {
     id: 6,
     category: 7, // Интернэт
-    level: 4,
+    level: 3,
     label: '"Upload" гэж юу вэ?',
     answers: [
       { label: "Интернэтээс файл татах", answerYn: false },
@@ -114,7 +114,7 @@ export const questions = [
   {
     id: 9,
     category: 2, // Гарны хослол
-    level: 7,
+    level: 5,
     label: 'Word дээр "Find" (Хайх) цонхыг нээх товчлол?',
     answers: [
       { label: "Ctrl + F", answerYn: true },
@@ -125,7 +125,7 @@ export const questions = [
   {
     id: 10,
     category: 6, // Ёс зүй
-    level: 7,
+    level: 5,
     label: '"Trolling" гэж юу вэ?',
     answers: [
       {
@@ -139,7 +139,7 @@ export const questions = [
   {
     id: 11,
     category: 5, // Компьютер
-    level: 7,
+    level: 6,
     label: '"Taskbar" гэж юу вэ?',
     answers: [
       { label: "Дэлгэцийн зураг", answerYn: false },
@@ -153,7 +153,7 @@ export const questions = [
   {
     id: 12,
     category: 1, // Word
-    level: 7,
+    level: 6,
     label: '"Ruler" (Шугам) харагдахгүй байвал аль цэснээс идэвхжүүлэх вэ?',
     answers: [
       { label: "Home", answerYn: false },

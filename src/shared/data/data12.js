@@ -13,7 +13,7 @@ export const questions = [
   {
     id: 1,
     category: 0,
-    level: 4,
+    level: 1,
     label: "=A1/B1 томьёо юу хийх вэ?",
     answers: [
       { label: "Хуваана", answerYn: true },
@@ -25,7 +25,7 @@ export const questions = [
   {
     id: 2,
     category: 1,
-    level: 4,
+    level: 1,
     label: "Текстийг зүүн тийш зэрэгцүүлэх (Align Left) товчлол?",
     answers: [
       { label: "Ctrl + L", answerYn: true },
@@ -37,7 +37,7 @@ export const questions = [
   {
     id: 3,
     category: 2,
-    level: 4,
+    level: 2,
     label: "Alt + F4 товчлуур юу хийдэг вэ?",
     answers: [
       { label: "Close (Хаах)", answerYn: true },
@@ -49,7 +49,7 @@ export const questions = [
   {
     id: 4,
     category: 5,
-    level: 4,
+    level: 2,
     label: '"Software" (Програм хангамж) гэж юу вэ?',
     answers: [
       { label: "Компьютерийг ажиллуулах заавар, програмууд", answerYn: true },
@@ -61,7 +61,7 @@ export const questions = [
   {
     id: 5,
     category: 4,
-    level: 4,
+    level: 3,
     label: '"Backup" гэж юу вэ?',
     answers: [
       {
@@ -76,7 +76,7 @@ export const questions = [
   {
     id: 6,
     category: 7,
-    level: 4,
+    level: 3,
     label: '"Wi-Fi" гэж юу вэ?',
     answers: [
       { label: "Утасгүй сүлжээ", answerYn: true },
@@ -112,7 +112,7 @@ export const questions = [
   {
     id: 9,
     category: 2,
-    level: 7,
+    level: 5,
     label: "Windows + E товчлуур юу хийдэг вэ?",
     answers: [
       { label: "File Explorer нээх", answerYn: true },
@@ -123,7 +123,7 @@ export const questions = [
   {
     id: 10,
     category: 6,
-    level: 7,
+    level: 5,
     label: "Цахим орчинд бусдын хувийн мэдээллийг зөвшөөрөлгүй тараах нь?",
     answers: [
       { label: "Буруу, хууль зөрчсөн үйлдэл", answerYn: true },
@@ -134,7 +134,7 @@ export const questions = [
   {
     id: 11,
     category: 5,
-    level: 7,
+    level: 6,
     label: '"OS" (Operating System) гэж юу вэ?',
     answers: [
       { label: "Үйлдлийн систем (Windows, Linux, macOS)", answerYn: true },
@@ -145,7 +145,7 @@ export const questions = [
   {
     id: 12,
     category: 1,
-    level: 7,
+    level: 6,
     label: "Фонтын төрлийг өөрчлөх хэсэг?",
     answers: [
       { label: "Font Family (Arial, Times New Roman...)", answerYn: true },

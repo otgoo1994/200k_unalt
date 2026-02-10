@@ -9,7 +9,7 @@ import winner from "/sound/winner.mp3";
 import { dataMap } from "../../shared/data";
 
 export const Home = () => {
-  const [answered, setAnswered] = useState(0);
+  const [answered, setAnswered] = useState(1);
   const [second, setSecond] = useState(60);
   const [balance, setBalance] = useState(200000);
   const [startSecond, setStartSecond] = useState(3);
@@ -123,11 +123,9 @@ export const Home = () => {
   };
 
   const getCurentCategory = () => {
-    const usedIds = JSON.parse(localStorage.getItem("usedQuestionIds")) || [];
-
     const availableCategoryIds = [
       ...new Set(
-        questions.filter((q) => !usedIds.includes(q.id)).map((q) => q.category),
+        questions.filter((q) => q.level == currentLevel).map((q) => q.category),
       ),
     ];
 
@@ -139,13 +137,12 @@ export const Home = () => {
   };
 
   const getCurrentQuestion = (category) => {
-    const usedIds = JSON.parse(localStorage.getItem("usedQuestionIds")) || [];
+    // const usedIds = JSON.parse(localStorage.getItem("usedQuestionIds")) || [];
 
     const qst = questions.filter(
       (q) =>
-        !usedIds.includes(q.id) &&
-        q.category == category.id &&
-        q.level >= currentLevel,
+        // !usedIds.includes(q.id) &&
+        q.category == category.id && q.level == currentLevel,
     );
     if (qst.length > 0) {
       return qst[0];

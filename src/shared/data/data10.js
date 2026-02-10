@@ -13,7 +13,7 @@ export const questions = [
   {
     id: 1,
     category: 0,
-    level: 4,
+    level: 1,
     label: '=UPPER("excel") функцийн үр дүн?',
     answers: [
       { label: "excel", answerYn: false },
@@ -25,7 +25,7 @@ export const questions = [
   {
     id: 2,
     category: 1,
-    level: 4,
+    level: 1,
     label: "Текстийн доогуур зураас татах (Underline) товчлол?",
     answers: [
       { label: "Ctrl + B", answerYn: false },
@@ -37,7 +37,7 @@ export const questions = [
   {
     id: 3,
     category: 2,
-    level: 4,
+    level: 2,
     label: "Ctrl + X товчлуур юу хийдэг вэ?",
     answers: [
       { label: "Cut (Тасдаж авах)", answerYn: true },
@@ -49,7 +49,7 @@ export const questions = [
   {
     id: 4,
     category: 5,
-    level: 4,
+    level: 2,
     label: '"Folder" (Хавтас)-ийн үндсэн үүрэг?',
     answers: [
       { label: "Файлуудыг эмх цэгцтэй хадгалах, ангилах", answerYn: true },
@@ -61,7 +61,7 @@ export const questions = [
   {
     id: 5,
     category: 4,
-    level: 4,
+    level: 3,
     label: "Хүчтэй нууц үгэнд юу орох ёстой вэ?",
     answers: [
       {
@@ -76,7 +76,7 @@ export const questions = [
   {
     id: 6,
     category: 7,
-    level: 4,
+    level: 3,
     label: '"Search Engine" (Хайлтын систем)-д аль нь хамаарах вэ?',
     answers: [
       { label: "Google, Bing, Yahoo", answerYn: true },
@@ -112,7 +112,7 @@ export const questions = [
   {
     id: 9,
     category: 2,
-    level: 7,
+    level: 5,
     label: "Ctrl + P товчлуур юу хийдэг вэ?",
     answers: [
       { label: "Print (Хэвлэх)", answerYn: true },
@@ -123,7 +123,7 @@ export const questions = [
   {
     id: 10,
     category: 6,
-    level: 7,
+    level: 5,
     label:
       "Бусдын зургийг зөвшөөрөлгүй авч, янзалж (meme болгож) тараах нь зөв үү?",
     answers: [
@@ -135,7 +135,7 @@ export const questions = [
   {
     id: 11,
     category: 5,
-    level: 7,
+    level: 6,
     label: "Компьютерийг бүрэн унтраах команд?",
     answers: [
       { label: "Shut Down", answerYn: true },
@@ -146,7 +146,7 @@ export const questions = [
   {
     id: 12,
     category: 1,
-    level: 7,
+    level: 6,
     label: "Шинэ хуудас эхлүүлэх (Page Break) товчлол?",
     answers: [
       { label: "Ctrl + Enter", answerYn: true },
